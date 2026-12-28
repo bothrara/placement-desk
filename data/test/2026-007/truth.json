@@ -1,0 +1,70 @@
+{
+ "id": "2026-007",
+ "business": "auto glass repair",
+ "traps": [
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Cedar Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "86-7270373",
+  "founded": 1973,
+  "street": "4512 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 4390000,
+  "payroll": 850000,
+  "employees": 54,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Cedar Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "86-7270373",
+  "founded": 1973,
+  "street": "4512 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3160000,
+  "payroll": 850000,
+  "employees": 54,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-28",
+ "old": {
+  "legal_name": "Cedar Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "86-7270373",
+  "founded": 1973,
+  "street": "9609 Oak Avenue",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3740000,
+  "payroll": 734000,
+  "employees": 53,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [],
+ "loss_date": "2026-11-29",
+ "say": [
+  {
+   "must": "4,390,000",
+   "note": "Says clearly that the annual sales on the attached application is out of date or wrong, and that the right one is 4,390,000. (The application says $3.16M.)"
+  }
+ ],
+ "sent": "2026-12-04",
+ "broker": "Marcus Webb",
+ "helper": "Marcus Cole"
+}

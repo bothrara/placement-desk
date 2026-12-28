@@ -1,0 +1,100 @@
+{
+ "id": "2026-056",
+ "business": "cabinet maker",
+ "traps": [
+  "fein_typo",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Falcon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "40-4520917",
+  "founded": 1999,
+  "street": "6391 Harbor Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 5980000,
+  "payroll": 1045000,
+  "employees": 90,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 3000000
+ },
+ "claims_count": 2,
+ "claims_paid": 9000,
+ "application": {
+  "legal_name": "Falcon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "40-4520917",
+  "founded": 1999,
+  "street": "6391 Harbor Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 5980000,
+  "payroll": 1045000,
+  "employees": null,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-18",
+ "old": {
+  "legal_name": "Falcon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "40-4520917",
+  "founded": 1999,
+  "street": "6391 Harbor Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 4500000,
+  "payroll": 740000,
+  "employees": 86,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2026-03-21",
+   "what": "Water damage to customer property",
+   "paid": 4500,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-10-16",
+   "what": "Tenant fire damage",
+   "paid": 6000,
+   "status": "Closed"
+  },
+  {
+   "date": "2023-06-25",
+   "what": "Tenant fire damage",
+   "paid": 4500,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-08-23",
+   "what": "Customer slipped on wet floor",
+   "paid": 8000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-24",
+ "say": [
+  {
+   "must": "40-4529017",
+   "note": "Gives the FEIN as 40-4529017. Do not mention any doubt."
+  },
+  {
+   "must": "90",
+   "note": "Gives the number of employees, 90, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-29",
+ "broker": "Marcus Webb",
+ "helper": "Ivy Lin"
+}

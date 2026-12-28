@@ -1,0 +1,89 @@
+{
+ "id": "2026-012",
+ "business": "craft brewery",
+ "traps": [
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Willow Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "32-2233834",
+  "founded": 1999,
+  "street": "9513 Quarry Road",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 1220000,
+  "payroll": 373000,
+  "employees": 17,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 10000,
+ "application": {
+  "legal_name": "Willow Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "32-2233834",
+  "founded": 1999,
+  "street": "9513 Quarry Road",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 1220000,
+  "payroll": 373000,
+  "employees": 17,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-29",
+ "old": {
+  "legal_name": "Willow Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "32-2233834",
+  "founded": 1999,
+  "street": "4476 Commerce Drive",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 1020000,
+  "payroll": 270000,
+  "employees": 13,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2026-06-14",
+   "what": "Tenant fire damage",
+   "paid": 1000,
+   "status": "Open"
+  },
+  {
+   "date": "2019-11-16",
+   "what": "Water damage to customer property",
+   "paid": 28500,
+   "status": "Open"
+  },
+  {
+   "date": "2023-11-23",
+   "what": "Tenant fire damage",
+   "paid": 9000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-28",
+ "say": [
+  {
+   "must": "32-2238334",
+   "note": "Gives the FEIN as 32-2238334. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-03",
+ "broker": "Tom Reed",
+ "helper": "Ruth Shah"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "2026-069",
+ "business": "commercial bakery",
+ "traps": [
+  "limits_up",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Pioneer Bakery Inc.",
+  "entity": "Corporation",
+  "fein": "40-3762053",
+  "founded": 1974,
+  "street": "5075 Harbor Street",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 5940000,
+  "payroll": 2226000,
+  "employees": 66,
+  "effective": "2027-04-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 4000000
+ },
+ "claims_count": 1,
+ "claims_paid": 17000,
+ "application": {
+  "legal_name": "Pioneer Bakery Inc.",
+  "entity": "Corporation",
+  "fein": "40-3762053",
+  "founded": 1974,
+  "street": "5075 Harbor Street",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": null,
+  "payroll": 2226000,
+  "employees": 66,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-25",
+ "old": {
+  "legal_name": "Pioneer Bakery Inc.",
+  "entity": "Corporation",
+  "fein": "40-3762053",
+  "founded": 1974,
+  "street": "3807 Foundry Lane",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 4980000,
+  "payroll": 2039000,
+  "employees": 64,
+  "effective": "2026-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-02-20",
+ "claims": [
+  {
+   "date": "2021-04-04",
+   "what": "Customer slipped on wet floor",
+   "paid": 5000,
+   "status": "Closed"
+  },
+  {
+   "date": "2019-08-24",
+   "what": "Water damage to customer property",
+   "paid": 21500,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-04-17",
+   "what": "Tenant fire damage",
+   "paid": 28500,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-10-14",
+   "what": "Water damage to customer property",
+   "paid": 17000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-01",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  },
+  {
+   "must": "$5,940,000",
+   "note": "Gives the annual sales, $5,940,000, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-12-06",
+ "broker": "Omar Baker",
+ "helper": "Tom Lin"
+}

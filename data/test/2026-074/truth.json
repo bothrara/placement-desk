@@ -1,0 +1,88 @@
+{
+ "id": "2026-074",
+ "business": "dental laboratory",
+ "traps": [
+  "other_client",
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Prairie Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "84-6434044",
+  "founded": 1984,
+  "street": "6997 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 990000,
+  "payroll": 326000,
+  "employees": 13,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 1,
+ "claims_paid": 4500,
+ "application": {
+  "legal_name": "Prairie Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "84-6434044",
+  "founded": 1984,
+  "street": "6997 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 990000,
+  "payroll": 326000,
+  "employees": 18,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-01",
+ "old": {
+  "legal_name": "Prairie Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "84-6434044",
+  "founded": 1984,
+  "street": "6997 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 770000,
+  "payroll": 239000,
+  "employees": 11,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [
+  {
+   "date": "2024-12-27",
+   "what": "Water damage to customer property",
+   "paid": 4500,
+   "status": "Closed"
+  },
+  {
+   "date": "2019-10-26",
+   "what": "Water damage to customer property",
+   "paid": 26500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-01",
+ "say": [
+  {
+   "must": "4,790,000",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Beacon Catering LLC, whose annual sales are 4,790,000 and whose policy renews on March 15, 2027."
+  },
+  {
+   "must": "13",
+   "note": "Says clearly that the number of employees on the attached application is out of date or wrong, and that the right one is 13. (The application says 18.)"
+  }
+ ],
+ "sent": "2026-12-06",
+ "broker": "Helen Frey",
+ "helper": "Priya Frey"
+}

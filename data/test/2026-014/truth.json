@@ -1,0 +1,91 @@
+{
+ "id": "2026-014",
+ "business": "flooring installer",
+ "traps": [
+  "missing",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Lantern Flooring Inc.",
+  "entity": "Corporation",
+  "fein": "31-8364635",
+  "founded": 2004,
+  "street": "2276 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 4150000,
+  "payroll": 1267000,
+  "employees": 63,
+  "effective": "2027-02-01",
+  "each_occurrence": null,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "claims_count": 3,
+ "claims_paid": 50500,
+ "application": {
+  "legal_name": "Lantern Flooring Inc.",
+  "entity": "Corporation",
+  "fein": "31-8364635",
+  "founded": null,
+  "street": "2276 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 4150000,
+  "payroll": 1267000,
+  "employees": 63,
+  "effective": "2027-02-01",
+  "each_occurrence": null,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-12-05",
+ "old": {
+  "legal_name": "Lantern Flooring Inc.",
+  "entity": "Corporation",
+  "fein": "31-8364635",
+  "founded": 2004,
+  "street": "2276 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 3150000,
+  "payroll": 1063000,
+  "employees": 59,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [
+  {
+   "date": "2024-02-18",
+   "what": "Customer vehicle damaged",
+   "paid": 15500,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-07-04",
+   "what": "Customer vehicle damaged",
+   "paid": 27000,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-04-07",
+   "what": "Tenant fire damage",
+   "paid": 8000,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-01-03",
+   "what": "Water damage to customer property",
+   "paid": 24500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-04",
+ "say": [],
+ "sent": "2026-12-09",
+ "broker": "Omar Novak",
+ "helper": "Ruth Frey"
+}

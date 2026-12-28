@@ -1,0 +1,15 @@
+[project]
+name = "placement-desk"
+version = "0.1.0"
+description = "Turns broker email and PDFs into insurance submissions: evidence for every value, a question when it is not sure, and each carrier reached exactly once"
+requires-python = ">=3.11"
+dependencies = ["psycopg[binary]", "reportlab", "pypdfium2", "numpy"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["desk"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

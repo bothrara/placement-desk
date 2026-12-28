@@ -1,0 +1,77 @@
+{
+ "id": "2026-078",
+ "business": "coffee roaster",
+ "traps": [
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Orchard Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "30-7159946",
+  "founded": 1984,
+  "street": "4178 Commerce Drive",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 8430000,
+  "payroll": 2534000,
+  "employees": 67,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 3000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Orchard Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "30-7159946",
+  "founded": 1984,
+  "street": "4178 Commerce Drive",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 8430000,
+  "payroll": 2534000,
+  "employees": null,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-17",
+ "old": {
+  "legal_name": "Orchard Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "30-7159946",
+  "founded": 1984,
+  "street": "4178 Commerce Drive",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 6790000,
+  "payroll": 2115000,
+  "employees": 65,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2021-08-24",
+   "what": "Product complaint",
+   "paid": 26500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-17",
+ "say": [
+  {
+   "must": "67",
+   "note": "Gives the number of employees, 67, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-22",
+ "broker": "Ivy Baker",
+ "helper": "Tom Lin"
+}

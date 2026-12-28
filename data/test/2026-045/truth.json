@@ -1,0 +1,71 @@
+{
+ "id": "2026-045",
+ "business": "gym",
+ "traps": [
+  "email_only",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Meadow Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": "72-5128378",
+  "founded": 1970,
+  "street": "2165 Quarry Road",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 7340000,
+  "payroll": 1982000,
+  "employees": 111,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Meadow Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": null,
+  "founded": 1970,
+  "street": "2165 Quarry Road",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 7340000,
+  "payroll": 1982000,
+  "employees": 111,
+  "effective": null,
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-23",
+ "old": {
+  "legal_name": "Meadow Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": "72-5128378",
+  "founded": 1970,
+  "street": "2165 Quarry Road",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 6580000,
+  "payroll": 1694000,
+  "employees": 110,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [],
+ "loss_date": "2026-11-20",
+ "say": [
+  {
+   "must": "February 15, 2027",
+   "note": "Gives the effective date they want, February 15, 2027, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-25",
+ "broker": "Omar Webb",
+ "helper": "Dana Ortiz"
+}

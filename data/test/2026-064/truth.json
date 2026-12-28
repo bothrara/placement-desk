@@ -1,0 +1,84 @@
+{
+ "id": "2026-064",
+ "business": "coffee roaster",
+ "traps": [
+  "vague",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Sierra Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "79-2629708",
+  "founded": 2014,
+  "street": "7158 Commerce Drive",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 8640000,
+  "payroll": null,
+  "employees": 82,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "claims_count": 1,
+ "claims_paid": 18500,
+ "application": {
+  "legal_name": "Sierra Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "79-2629708",
+  "founded": 2014,
+  "street": "7158 Commerce Drive",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 8640000,
+  "payroll": null,
+  "employees": 82,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-21",
+ "old": {
+  "legal_name": "Sierra Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "79-2629708",
+  "founded": 2014,
+  "street": "1369 Foundry Lane",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 7380000,
+  "payroll": 2845000,
+  "employees": 80,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2022-11-18",
+   "what": "Customer vehicle damaged",
+   "paid": 18500,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-07-27",
+   "what": "Tenant fire damage",
+   "paid": 17000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-26",
+ "say": [
+  {
+   "must": "3 to 3.2 million",
+   "note": "Says the annual payroll is somewhere around 3 to 3.2 million, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-12-01",
+ "broker": "Priya Haddad",
+ "helper": "Dana Novak"
+}

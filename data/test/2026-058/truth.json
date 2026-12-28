@@ -1,0 +1,93 @@
+{
+ "id": "2026-058",
+ "business": "coffee roaster",
+ "traps": [
+  "email_only",
+  "limits_up",
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Granite Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "40-2999523",
+  "founded": 1988,
+  "street": "5125 Commerce Drive",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 420000,
+  "payroll": 86000,
+  "employees": 4,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 4000000
+ },
+ "claims_count": 1,
+ "claims_paid": 2500,
+ "application": {
+  "legal_name": "Granite Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "40-2999523",
+  "founded": 1988,
+  "street": "5125 Commerce Drive",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 420000,
+  "payroll": null,
+  "employees": 4,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-20",
+ "old": {
+  "legal_name": "Granite Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "40-2999523",
+  "founded": 1988,
+  "street": "2020 Oak Avenue",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 390000,
+  "payroll": 65000,
+  "employees": 1,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2020-03-26",
+   "what": "Tenant fire damage",
+   "paid": 14000,
+   "status": "Open"
+  },
+  {
+   "date": "2024-09-11",
+   "what": "Tenant fire damage",
+   "paid": 2500,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-26",
+ "say": [
+  {
+   "must": "86,000",
+   "note": "Gives the annual payroll, $86,000, because it was left open on the application."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  },
+  {
+   "must": "40-2999253",
+   "note": "Gives the FEIN as 40-2999253. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-01",
+ "broker": "Marcus Webb",
+ "helper": "Priya Ortiz"
+}

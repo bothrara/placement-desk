@@ -1,0 +1,29 @@
+{
+ "each": {
+  "places": 16,
+  "submissions": 51,
+  "once": 50,
+  "twice_or_more": 0,
+  "lost": 0,
+  "given_to_a_person": 2,
+  "clients_done": 17
+ },
+ "storm": {
+  "kills": 51,
+  "submissions": 900,
+  "once": 900,
+  "twice_or_more": 0,
+  "lost": 0,
+  "given_to_a_person": 26,
+  "clients_done": 300
+ },
+ "naive": {
+  "kills": 58,
+  "submissions": 900,
+  "once": 817,
+  "twice_or_more": 83,
+  "lost": 0,
+  "given_to_a_person": 0,
+  "clients_done": 300
+ }
+}

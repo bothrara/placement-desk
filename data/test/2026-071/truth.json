@@ -1,0 +1,95 @@
+{
+ "id": "2026-071",
+ "business": "bicycle shop",
+ "traps": [
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Quarry Bicycle Works Partners LP",
+  "entity": "Partnership",
+  "fein": "66-3602789",
+  "founded": 1989,
+  "street": "3260 Depot Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2730000,
+  "payroll": null,
+  "employees": 32,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "claims_count": 4,
+ "claims_paid": 66500,
+ "application": {
+  "legal_name": "Quarry Bicycle Works Partners LP",
+  "entity": "Partnership",
+  "fein": "66-3602789",
+  "founded": 1989,
+  "street": "3260 Depot Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2730000,
+  "payroll": null,
+  "employees": 32,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-27",
+ "old": {
+  "legal_name": "Quarry Bicycle Works Partners LP",
+  "entity": "Partnership",
+  "fein": "66-3602789",
+  "founded": 1989,
+  "street": "3260 Depot Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2240000,
+  "payroll": 602000,
+  "employees": 31,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [
+  {
+   "date": "2022-12-21",
+   "what": "Water damage to customer property",
+   "paid": 25500,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-09-15",
+   "what": "Water damage to customer property",
+   "paid": 4500,
+   "status": "Open"
+  },
+  {
+   "date": "2024-11-13",
+   "what": "Water damage to customer property",
+   "paid": 26500,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-06-30",
+   "what": "Product complaint",
+   "paid": 10000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-28",
+ "say": [
+  {
+   "must": "700-800k",
+   "note": "Says the annual payroll is somewhere around 700-800k, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-12-03",
+ "broker": "Priya Lin",
+ "helper": "Marcus Shah"
+}

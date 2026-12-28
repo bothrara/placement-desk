@@ -1,0 +1,77 @@
+{
+ "id": "2026-035",
+ "business": "metal machine shop",
+ "traps": [
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Redwood Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "46-4081069",
+  "founded": 1965,
+  "street": "5090 Harbor Street",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 4110000,
+  "payroll": 725000,
+  "employees": 47,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Redwood Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "46-4081069",
+  "founded": 1965,
+  "street": "5090 Harbor Street",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 4110000,
+  "payroll": 870000,
+  "employees": 47,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-11",
+ "old": {
+  "legal_name": "Redwood Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "46-4081069",
+  "founded": 1965,
+  "street": "5670 Market Street",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 3510000,
+  "payroll": 590000,
+  "employees": 46,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2021-11-06",
+   "what": "Customer vehicle damaged",
+   "paid": 24500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-15",
+ "say": [
+  {
+   "must": "$725k",
+   "note": "Says clearly that the annual payroll on the attached application is out of date or wrong, and that the right one is $725,000. (The application says $870,000.)"
+  }
+ ],
+ "sent": "2026-11-20",
+ "broker": "Marcus Novak",
+ "helper": "Tom Novak"
+}

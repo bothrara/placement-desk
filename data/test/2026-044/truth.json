@@ -1,0 +1,82 @@
+{
+ "id": "2026-044",
+ "business": "metal machine shop",
+ "traps": [
+  "email_only",
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Birch Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "86-8513967",
+  "founded": 1975,
+  "street": "7111 Oak Avenue",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": null,
+  "payroll": 587000,
+  "employees": 21,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 1,
+ "claims_paid": 19500,
+ "application": {
+  "legal_name": "Birch Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "86-8513967",
+  "founded": 1975,
+  "street": "7111 Oak Avenue",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": null,
+  "payroll": null,
+  "employees": 21,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-11",
+ "old": {
+  "legal_name": "Birch Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "86-8513967",
+  "founded": 1975,
+  "street": "7111 Oak Avenue",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 1630000,
+  "payroll": 514000,
+  "employees": 20,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2025-11-10",
+   "what": "Water damage to customer property",
+   "paid": 19500,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-17",
+ "say": [
+  {
+   "must": "$587,000",
+   "note": "Gives the annual payroll, $587k, because it was left open on the application."
+  },
+  {
+   "must": "2.2 to 2.4 million",
+   "note": "Says the annual sales is somewhere around 2.2 to 2.4 million, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-11-22",
+ "broker": "Priya Lin",
+ "helper": "Priya Shah"
+}

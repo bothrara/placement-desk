@@ -1,0 +1,99 @@
+{
+ "id": "2026-068",
+ "business": "commercial printer",
+ "traps": [
+  "corrected",
+  "other_client",
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Prairie Print Shop Inc.",
+  "entity": "Corporation",
+  "fein": "87-7162110",
+  "founded": 1999,
+  "street": "9727 Oak Avenue",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 2280000,
+  "payroll": null,
+  "employees": 27,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 33000,
+ "application": {
+  "legal_name": "Prairie Print Shop Inc.",
+  "entity": "Corporation",
+  "fein": "87-7162110",
+  "founded": 1999,
+  "street": "9727 Oak Avenue",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 2280000,
+  "payroll": null,
+  "employees": 27,
+  "effective": "2027-04-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-24",
+ "old": {
+  "legal_name": "Prairie Print Shop Inc.",
+  "entity": "Corporation",
+  "fein": "87-7162110",
+  "founded": 1999,
+  "street": "6009 Oak Avenue",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 1650000,
+  "payroll": 340000,
+  "employees": 26,
+  "effective": "2026-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-02-20",
+ "claims": [
+  {
+   "date": "2026-10-28",
+   "what": "Tenant fire damage",
+   "paid": 25500,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-09-27",
+   "what": "Customer vehicle damaged",
+   "paid": 7500,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-03-05",
+   "what": "Product complaint",
+   "paid": 21000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-25",
+ "say": [
+  {
+   "must": "April 1, 2027",
+   "note": "Says clearly that the effective date they want on the attached application is out of date or wrong, and that the right one is April 1, 2027. (The application says April 15, 2027.)"
+  },
+  {
+   "must": "2.49 million",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Granite Catering LLC, whose annual sales are 2.49 million and whose policy renews on March 15, 2027."
+  },
+  {
+   "must": "300-400k",
+   "note": "Says the annual payroll is somewhere around 300-400k, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-11-30",
+ "broker": "Priya Cole",
+ "helper": "Dana Haddad"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "2026-024",
+ "business": "metal machine shop",
+ "traps": [
+  "email_only",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Sierra Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "67-9479741",
+  "founded": 2009,
+  "street": "3275 Harbor Street",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 7430000,
+  "payroll": 2358000,
+  "employees": 80,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 4000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Sierra Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "67-9479741",
+  "founded": 2009,
+  "street": null,
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 7430000,
+  "payroll": 2358000,
+  "employees": 80,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-22",
+ "old": {
+  "legal_name": "Sierra Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "67-9479741",
+  "founded": 2009,
+  "street": "3275 Harbor Street",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 6010000,
+  "payroll": 1656000,
+  "employees": 79,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2019-02-04",
+   "what": "Water damage to customer property",
+   "paid": 24500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-23",
+ "say": [
+  {
+   "must": "3275 Harbor Street",
+   "note": "Gives the street address of the location, 3275 Harbor Street, because it was left open on the application."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-11-28",
+ "broker": "Ivy Ortiz",
+ "helper": "Dana Novak"
+}

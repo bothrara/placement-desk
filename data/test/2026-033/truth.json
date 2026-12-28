@@ -1,0 +1,101 @@
+{
+ "id": "2026-033",
+ "business": "catering",
+ "traps": [
+  "vague",
+  "fein_typo",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Juniper Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "48-1190974",
+  "founded": 2003,
+  "street": "1897 Depot Street",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 2680000,
+  "payroll": null,
+  "employees": 18,
+  "effective": "2027-01-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 4000000
+ },
+ "claims_count": 3,
+ "claims_paid": 41000,
+ "application": {
+  "legal_name": "Juniper Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "48-1190974",
+  "founded": 2003,
+  "street": "1897 Depot Street",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 2680000,
+  "payroll": null,
+  "employees": 18,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-27",
+ "old": {
+  "legal_name": "Juniper Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "48-1190974",
+  "founded": 2003,
+  "street": "7901 Foundry Lane",
+  "city": "Dayton",
+  "zip": "45402",
+  "revenue": 1920000,
+  "payroll": 677000,
+  "employees": 16,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [
+  {
+   "date": "2023-05-01",
+   "what": "Product complaint",
+   "paid": 12500,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-03-19",
+   "what": "Tenant fire damage",
+   "paid": 6000,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-09-08",
+   "what": "Product complaint",
+   "paid": 20500,
+   "status": "Closed"
+  },
+  {
+   "date": "2024-10-29",
+   "what": "Customer vehicle damaged",
+   "paid": 8000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-30",
+ "say": [
+  {
+   "must": "800-900k",
+   "note": "Says the annual payroll is somewhere around 800-900k, the client still has to confirm the exact number."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-05",
+ "broker": "Luis Frey",
+ "helper": "Ruth Reed"
+}

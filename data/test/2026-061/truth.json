@@ -1,0 +1,78 @@
+{
+ "id": "2026-061",
+ "business": "landscaping",
+ "traps": [
+  "limits_up",
+  "missing"
+ ],
+ "right": {
+  "legal_name": "Prairie Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "78-4134328",
+  "founded": 2012,
+  "street": "319 Mill Road",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 3260000,
+  "payroll": 934000,
+  "employees": 44,
+  "effective": "2027-02-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": null,
+  "aggregate": 4000000
+ },
+ "claims_count": 1,
+ "claims_paid": 22000,
+ "application": {
+  "legal_name": "Prairie Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "78-4134328",
+  "founded": 2012,
+  "street": "319 Mill Road",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 3260000,
+  "payroll": 934000,
+  "employees": 44,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": null,
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-02",
+ "old": {
+  "legal_name": "Prairie Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "78-4134328",
+  "founded": 2012,
+  "street": "2656 Mill Road",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 2720000,
+  "payroll": 714000,
+  "employees": 42,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [
+  {
+   "date": "2025-09-02",
+   "what": "Customer slipped on wet floor",
+   "paid": 22000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-12-02",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-07",
+ "broker": "Ivy Frey",
+ "helper": "Ivy Baker"
+}

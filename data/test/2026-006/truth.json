@@ -1,0 +1,82 @@
+{
+ "id": "2026-006",
+ "business": "craft brewery",
+ "traps": [
+  "email_only",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Granite Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "66-4954803",
+  "founded": 1981,
+  "street": "4276 Oak Avenue",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 3830000,
+  "payroll": 902000,
+  "employees": 30,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 4000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Granite Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "66-4954803",
+  "founded": 1981,
+  "street": "4276 Oak Avenue",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": null,
+  "payroll": 902000,
+  "employees": 30,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-18",
+ "old": {
+  "legal_name": "Granite Brewing Partners LP",
+  "entity": "Partnership",
+  "fein": "66-4954803",
+  "founded": 1981,
+  "street": "8708 Depot Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 3080000,
+  "payroll": 715000,
+  "employees": 26,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2019-02-16",
+   "what": "Customer vehicle damaged",
+   "paid": 2000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-22",
+ "say": [
+  {
+   "must": "3.83 million",
+   "note": "Gives the annual sales, $3,830,000, because it was left open on the application."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-11-27",
+ "broker": "Luis Novak",
+ "helper": "Ivy Haddad"
+}

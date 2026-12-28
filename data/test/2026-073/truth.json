@@ -1,0 +1,95 @@
+{
+ "id": "2026-073",
+ "business": "gym",
+ "traps": [
+  "corrected",
+  "email_only",
+  "missing"
+ ],
+ "right": {
+  "legal_name": "Juniper Fitness Inc.",
+  "entity": "Corporation",
+  "fein": "39-2117723",
+  "founded": 1971,
+  "street": "3065 Depot Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 8230000,
+  "payroll": 2383000,
+  "employees": 84,
+  "effective": "2027-02-01",
+  "each_occurrence": null,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "claims_count": 1,
+ "claims_paid": 8500,
+ "application": {
+  "legal_name": "Juniper Fitness Inc.",
+  "entity": "Corporation",
+  "fein": "39-2117723",
+  "founded": 1971,
+  "street": "3065 Depot Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 8230000,
+  "payroll": null,
+  "employees": 84,
+  "effective": "2027-02-15",
+  "each_occurrence": null,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-17",
+ "old": {
+  "legal_name": "Juniper Fitness Inc.",
+  "entity": "Corporation",
+  "fein": "39-2117723",
+  "founded": 1971,
+  "street": "3065 Depot Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 5760000,
+  "payroll": 2098000,
+  "employees": 80,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [
+  {
+   "date": "2022-05-13",
+   "what": "Tenant fire damage",
+   "paid": 8500,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-08-23",
+   "what": "Tenant fire damage",
+   "paid": 3500,
+   "status": "Open"
+  },
+  {
+   "date": "2019-03-29",
+   "what": "Product complaint",
+   "paid": 24000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-19",
+ "say": [
+  {
+   "must": "February 1, 2027",
+   "note": "Says clearly that the effective date they want on the attached application is out of date or wrong, and that the right one is February 1, 2027. (The application says February 15, 2027.)"
+  },
+  {
+   "must": "2,383,000",
+   "note": "Gives the annual payroll, 2,383,000, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-24",
+ "broker": "Priya Haddad",
+ "helper": "Dana Cole"
+}

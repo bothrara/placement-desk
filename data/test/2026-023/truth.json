@@ -1,0 +1,94 @@
+{
+ "id": "2026-023",
+ "business": "pet supply store",
+ "traps": [
+  "other_client",
+  "conflict"
+ ],
+ "right": {
+  "legal_name": "Anchor Pet Supply Inc.",
+  "entity": "Corporation",
+  "fein": "22-3490839",
+  "founded": 2009,
+  "street": "4226 Market Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 3800000,
+  "payroll": null,
+  "employees": 60,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 28000,
+ "application": {
+  "legal_name": "Anchor Pet Supply Inc.",
+  "entity": "Corporation",
+  "fein": "22-3490839",
+  "founded": 2009,
+  "street": "4226 Market Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 3800000,
+  "payroll": 919000,
+  "employees": 60,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-27",
+ "old": {
+  "legal_name": "Anchor Pet Supply Inc.",
+  "entity": "Corporation",
+  "fein": "22-3490839",
+  "founded": 2009,
+  "street": "4226 Market Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 3290000,
+  "payroll": 791000,
+  "employees": 56,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [
+  {
+   "date": "2025-04-02",
+   "what": "Water damage to customer property",
+   "paid": 10000,
+   "status": "Open"
+  },
+  {
+   "date": "2023-06-02",
+   "what": "Water damage to customer property",
+   "paid": 18000,
+   "status": "Closed"
+  },
+  {
+   "date": "2019-11-30",
+   "what": "Customer vehicle damaged",
+   "paid": 28500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-26",
+ "say": [
+  {
+   "must": "7.63 million",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Willow Flooring LLC, whose annual sales are 7.63 million and whose policy renews on March 15, 2027."
+  },
+  {
+   "must": "1.24 million",
+   "note": "Mentions in passing that the annual payroll is $1.24M. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-12-01",
+ "broker": "Marcus Ortiz",
+ "helper": "Grace Haddad"
+}

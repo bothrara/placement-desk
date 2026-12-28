@@ -1,0 +1,80 @@
+{
+ "id": "2026-029",
+ "business": "flooring installer",
+ "traps": [
+  "other_client",
+  "corrected",
+  "conflict"
+ ],
+ "right": {
+  "legal_name": "Falcon Flooring LLC",
+  "entity": "LLC",
+  "fein": "58-7255832",
+  "founded": 1999,
+  "street": "2958 Commerce Drive",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 2720000,
+  "payroll": null,
+  "employees": 40,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Falcon Flooring LLC",
+  "entity": "LLC",
+  "fein": "58-7255832",
+  "founded": 1999,
+  "street": "2958 Commerce Drive",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 2720000,
+  "payroll": 1004000,
+  "employees": 40,
+  "effective": "2027-01-29",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-18",
+ "old": {
+  "legal_name": "Falcon Flooring LLC",
+  "entity": "LLC",
+  "fein": "58-7255832",
+  "founded": 1999,
+  "street": "2958 Commerce Drive",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 2310000,
+  "payroll": 869000,
+  "employees": 36,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [],
+ "loss_date": "2026-11-23",
+ "say": [
+  {
+   "must": "2,180,000",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Birch Landscaping LLC, whose annual sales are 2,180,000 and whose policy renews on March 15, 2027."
+  },
+  {
+   "must": "January 15, 2027",
+   "note": "Says clearly that the effective date they want on the attached application is out of date or wrong, and that the right one is 1/15/2027. (The application says January 29, 2027.)"
+  },
+  {
+   "must": "720K",
+   "note": "Mentions in passing that the annual payroll is $720,000. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-11-28",
+ "broker": "Luis Cole",
+ "helper": "Ivy Baker"
+}

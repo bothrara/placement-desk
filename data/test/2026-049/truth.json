@@ -1,0 +1,82 @@
+{
+ "id": "2026-049",
+ "business": "cabinet maker",
+ "traps": [
+  "conflict",
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Granite Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "60-9921891",
+  "founded": 1985,
+  "street": "5148 Oak Avenue",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 7220000,
+  "payroll": null,
+  "employees": 109,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "claims_count": 1,
+ "claims_paid": 25500,
+ "application": {
+  "legal_name": "Granite Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "60-9921891",
+  "founded": 1985,
+  "street": "8605 Market Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 7220000,
+  "payroll": 2600000,
+  "employees": 109,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-27",
+ "old": {
+  "legal_name": "Granite Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "60-9921891",
+  "founded": 1985,
+  "street": "7333 Foundry Lane",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 5990000,
+  "payroll": 2023000,
+  "employees": 108,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [
+  {
+   "date": "2026-05-24",
+   "what": "Customer slipped on wet floor",
+   "paid": 25500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-03",
+ "say": [
+  {
+   "must": "1.87 million",
+   "note": "Mentions in passing that the annual payroll is $1.87M. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  },
+  {
+   "must": "5148 Oak Avenue",
+   "note": "Says clearly that the street address of the location on the attached application is out of date or wrong, and that the right one is 5148 Oak Avenue. (The application says 8605 Market Street.)"
+  }
+ ],
+ "sent": "2026-12-08",
+ "broker": "Luis Baker",
+ "helper": "Marcus Shah"
+}

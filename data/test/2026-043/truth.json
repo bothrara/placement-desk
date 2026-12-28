@@ -1,0 +1,85 @@
+{
+ "id": "2026-043",
+ "business": "coffee roaster",
+ "traps": [
+  "fein_typo",
+  "only_old",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Granite Coffee Roasters LLC",
+  "entity": "LLC",
+  "fein": "71-6555004",
+  "founded": 1969,
+  "street": "9841 Commerce Drive",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2310000,
+  "payroll": 812000,
+  "employees": null,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 47500,
+ "application": {
+  "legal_name": "Granite Coffee Roasters LLC",
+  "entity": "LLC",
+  "fein": "71-6555004",
+  "founded": 1969,
+  "street": "9841 Commerce Drive",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2310000,
+  "payroll": null,
+  "employees": null,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-13",
+ "old": {
+  "legal_name": "Granite Coffee Roasters LLC",
+  "entity": "LLC",
+  "fein": "71-6555004",
+  "founded": 1969,
+  "street": "6932 Oak Avenue",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 1720000,
+  "payroll": 731000,
+  "employees": 21,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [
+  {
+   "date": "2022-08-15",
+   "what": "Product complaint",
+   "paid": 25000,
+   "status": "Open"
+  },
+  {
+   "date": "2022-03-17",
+   "what": "Customer slipped on wet floor",
+   "paid": 22500,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-17",
+ "say": [
+  {
+   "must": "$812,000",
+   "note": "Gives the annual payroll, 812,000, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-22",
+ "broker": "Ivy Haddad",
+ "helper": "Dana Reed"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "2026-079",
+ "business": "commercial printer",
+ "traps": [
+  "missing",
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Beacon Print Shop Partners LP",
+  "entity": "Partnership",
+  "fein": "65-2988501",
+  "founded": 2017,
+  "street": "8207 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3620000,
+  "payroll": 748000,
+  "employees": 25,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 41500,
+ "application": {
+  "legal_name": "Beacon Print Shop Partners LP",
+  "entity": "Partnership",
+  "fein": "65-2988501",
+  "founded": null,
+  "street": "8207 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3620000,
+  "payroll": 748000,
+  "employees": 25,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-25",
+ "old": {
+  "legal_name": "Beacon Print Shop Partners LP",
+  "entity": "Partnership",
+  "fein": "65-2988501",
+  "founded": 2017,
+  "street": "8207 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3430000,
+  "payroll": 706000,
+  "employees": 24,
+  "effective": "2026-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-02-20",
+ "claims": [
+  {
+   "date": "2025-06-06",
+   "what": "Water damage to customer property",
+   "paid": 18500,
+   "status": "Closed"
+  },
+  {
+   "date": "2023-12-14",
+   "what": "Product complaint",
+   "paid": 23000,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-05-11",
+   "what": "Product complaint",
+   "paid": 13500,
+   "status": "Closed"
+  },
+  {
+   "date": "2019-07-16",
+   "what": "Water damage to customer property",
+   "paid": 10000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-28",
+ "say": [
+  {
+   "must": "65-2898501",
+   "note": "Gives the FEIN as 65-2898501. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-03",
+ "broker": "Grace Lin",
+ "helper": "Omar Baker"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "2026-048",
+ "business": "auto glass repair",
+ "traps": [
+  "email_only",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Beacon Auto Glass Inc.",
+  "entity": "Corporation",
+  "fein": "22-9660329",
+  "founded": 1976,
+  "street": "4396 Commerce Drive",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 6060000,
+  "payroll": 1907000,
+  "employees": null,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 40500,
+ "application": {
+  "legal_name": "Beacon Auto Glass Inc.",
+  "entity": "Corporation",
+  "fein": "22-9660329",
+  "founded": 1976,
+  "street": "4396 Commerce Drive",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 6060000,
+  "payroll": 1907000,
+  "employees": null,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-23",
+ "old": {
+  "legal_name": "Beacon Auto Glass Inc.",
+  "entity": "Corporation",
+  "fein": "22-9660329",
+  "founded": 1976,
+  "street": "4396 Commerce Drive",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 5150000,
+  "payroll": 1396000,
+  "employees": 81,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2024-10-18",
+   "what": "Product complaint",
+   "paid": 13500,
+   "status": "Closed"
+  },
+  {
+   "date": "2022-03-25",
+   "what": "Product complaint",
+   "paid": 27000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-29",
+ "say": [
+  {
+   "must": "2/15/2027",
+   "note": "Gives the effective date they want, February 15, 2027, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-12-04",
+ "broker": "Marcus Baker",
+ "helper": "Priya Cole"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "2026-028",
+ "business": "pet supply store",
+ "traps": [
+  "fein_typo",
+  "missing"
+ ],
+ "right": {
+  "legal_name": "Pioneer Pet Supply Partners LP",
+  "entity": "Partnership",
+  "fein": "22-7494920",
+  "founded": 1998,
+  "street": "2555 Depot Street",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 2590000,
+  "payroll": 777000,
+  "employees": 30,
+  "effective": "2027-01-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 3000000
+ },
+ "claims_count": 1,
+ "claims_paid": 15000,
+ "application": {
+  "legal_name": "Pioneer Pet Supply Partners LP",
+  "entity": "Partnership",
+  "fein": "22-7494920",
+  "founded": null,
+  "street": "2555 Depot Street",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 2590000,
+  "payroll": 777000,
+  "employees": 30,
+  "effective": "2027-01-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-12-05",
+ "old": {
+  "legal_name": "Pioneer Pet Supply Partners LP",
+  "entity": "Partnership",
+  "fein": "22-7494920",
+  "founded": 1998,
+  "street": "3269 Market Street",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 2260000,
+  "payroll": 687000,
+  "employees": 26,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [
+  {
+   "date": "2025-04-03",
+   "what": "Product complaint",
+   "paid": 15000,
+   "status": "Open"
+  },
+  {
+   "date": "2019-09-23",
+   "what": "Product complaint",
+   "paid": 19000,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-11-21",
+   "what": "Tenant fire damage",
+   "paid": 19000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-03",
+ "say": [
+  {
+   "must": "22-7499420",
+   "note": "Gives the FEIN as 22-7499420. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-08",
+ "broker": "Priya Reed",
+ "helper": "Tom Haddad"
+}

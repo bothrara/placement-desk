@@ -1,0 +1,90 @@
+{
+ "id": "2026-053",
+ "business": "flooring installer",
+ "traps": [
+  "email_only",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Anchor Flooring Partners LP",
+  "entity": "Partnership",
+  "fein": "53-4057665",
+  "founded": 1970,
+  "street": "142 Mill Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 3400000,
+  "payroll": 666000,
+  "employees": 37,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "claims_count": 2,
+ "claims_paid": 34000,
+ "application": {
+  "legal_name": "Anchor Flooring Partners LP",
+  "entity": "Partnership",
+  "fein": "53-4057665",
+  "founded": null,
+  "street": "142 Mill Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 3400000,
+  "payroll": 666000,
+  "employees": null,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-12-05",
+ "old": {
+  "legal_name": "Anchor Flooring Partners LP",
+  "entity": "Partnership",
+  "fein": "53-4057665",
+  "founded": 1970,
+  "street": "142 Mill Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2990000,
+  "payroll": 509000,
+  "employees": 36,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2023-01-12",
+   "what": "Product complaint",
+   "paid": 27500,
+   "status": "Closed"
+  },
+  {
+   "date": "2025-12-27",
+   "what": "Tenant fire damage",
+   "paid": 6500,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-09-01",
+   "what": "Tenant fire damage",
+   "paid": 22500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-03",
+ "say": [
+  {
+   "must": "37",
+   "note": "Gives the number of employees, 37, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-12-08",
+ "broker": "Ruth Cole",
+ "helper": "Grace Webb"
+}

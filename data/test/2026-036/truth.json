@@ -1,0 +1,99 @@
+{
+ "id": "2026-036",
+ "business": "landscaping",
+ "traps": [
+  "corrected",
+  "vague",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Copper Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "34-2329456",
+  "founded": 1987,
+  "street": "1966 Depot Street",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 6550000,
+  "payroll": null,
+  "employees": 84,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 4000000
+ },
+ "claims_count": 2,
+ "claims_paid": 28000,
+ "application": {
+  "legal_name": "Copper Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "34-2329456",
+  "founded": 1987,
+  "street": "1966 Depot Street",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 4720000,
+  "payroll": null,
+  "employees": 84,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-24",
+ "old": {
+  "legal_name": "Copper Landscaping Inc.",
+  "entity": "Corporation",
+  "fein": "34-2329456",
+  "founded": 1987,
+  "street": "7278 Market Street",
+  "city": "Akron",
+  "zip": "44308",
+  "revenue": 4770000,
+  "payroll": 1114000,
+  "employees": 82,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2021-11-03",
+   "what": "Customer slipped on wet floor",
+   "paid": 0,
+   "status": "Closed"
+  },
+  {
+   "date": "2026-07-07",
+   "what": "Water damage to customer property",
+   "paid": 22000,
+   "status": "Closed"
+  },
+  {
+   "date": "2025-10-02",
+   "what": "Water damage to customer property",
+   "paid": 6000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-28",
+ "say": [
+  {
+   "must": "6.55 million",
+   "note": "Says clearly that the annual sales on the attached application is out of date or wrong, and that the right one is 6.55 million. (The application says $4.72M.)"
+  },
+  {
+   "must": "1.2 to 1.4 million",
+   "note": "Says the annual payroll is somewhere around 1.2 to 1.4 million, the client still has to confirm the exact number."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-03",
+ "broker": "Dana Reed",
+ "helper": "Helen Lin"
+}

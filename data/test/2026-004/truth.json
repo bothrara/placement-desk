@@ -1,0 +1,71 @@
+{
+ "id": "2026-004",
+ "business": "flooring installer",
+ "traps": [
+  "conflict",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Quarry Flooring Inc.",
+  "entity": "Corporation",
+  "fein": "55-4920308",
+  "founded": 2000,
+  "street": "1907 Market Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1380000,
+  "payroll": 426000,
+  "employees": 16,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Quarry Flooring Inc.",
+  "entity": "Corporation",
+  "fein": null,
+  "founded": 2000,
+  "street": "1907 Market Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1380000,
+  "payroll": 426000,
+  "employees": 16,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-19",
+ "old": {
+  "legal_name": "Quarry Flooring Inc.",
+  "entity": "Corporation",
+  "fein": "55-4920308",
+  "founded": 2000,
+  "street": "1907 Market Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1260000,
+  "payroll": 326000,
+  "employees": 14,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [],
+ "loss_date": "2026-11-20",
+ "say": [
+  {
+   "must": "1/15/2027",
+   "note": "Mentions in passing that the effective date they want is 1/15/2027. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-11-25",
+ "broker": "Marcus Lin",
+ "helper": "Priya Reed"
+}

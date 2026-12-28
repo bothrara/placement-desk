@@ -1,0 +1,91 @@
+{
+ "id": "2026-032",
+ "business": "catering",
+ "traps": [
+  "limits_up",
+  "missing",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Cedar Catering Inc.",
+  "entity": "Corporation",
+  "fein": "63-9955397",
+  "founded": 2021,
+  "street": "8376 Foundry Lane",
+  "city": "Madison",
+  "zip": null,
+  "revenue": 7430000,
+  "payroll": null,
+  "employees": 51,
+  "effective": "2027-01-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 4000000
+ },
+ "claims_count": 2,
+ "claims_paid": 23500,
+ "application": {
+  "legal_name": "Cedar Catering Inc.",
+  "entity": "Corporation",
+  "fein": "63-9955397",
+  "founded": 2021,
+  "street": "8376 Foundry Lane",
+  "city": "Madison",
+  "zip": null,
+  "revenue": 7430000,
+  "payroll": null,
+  "employees": 51,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-29",
+ "old": {
+  "legal_name": "Cedar Catering Inc.",
+  "entity": "Corporation",
+  "fein": "63-9955397",
+  "founded": 2021,
+  "street": "8376 Foundry Lane",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 5580000,
+  "payroll": 1684000,
+  "employees": 47,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [
+  {
+   "date": "2026-03-15",
+   "what": "Customer vehicle damaged",
+   "paid": 11500,
+   "status": "Open"
+  },
+  {
+   "date": "2026-06-24",
+   "what": "Water damage to customer property",
+   "paid": 12000,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-07-22",
+   "what": "Product complaint",
+   "paid": 26000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-12-01",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-06",
+ "broker": "Marcus Ortiz",
+ "helper": "Ruth Novak"
+}

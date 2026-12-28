@@ -1,0 +1,82 @@
+{
+ "id": "2026-026",
+ "business": "landscaping",
+ "traps": [
+  "limits_up",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Lantern Landscaping LLC",
+  "entity": "LLC",
+  "fein": "56-3130555",
+  "founded": 2014,
+  "street": "1251 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 6710000,
+  "payroll": 1633000,
+  "employees": 49,
+  "effective": "2027-02-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 4000000
+ },
+ "claims_count": 1,
+ "claims_paid": 1000,
+ "application": {
+  "legal_name": "Lantern Landscaping LLC",
+  "entity": "LLC",
+  "fein": "56-3130555",
+  "founded": 2014,
+  "street": "1251 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 6710000,
+  "payroll": 1633000,
+  "employees": 49,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-17",
+ "old": {
+  "legal_name": "Lantern Landscaping LLC",
+  "entity": "LLC",
+  "fein": "56-3130555",
+  "founded": 2014,
+  "street": "3763 Foundry Lane",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 6040000,
+  "payroll": 1307000,
+  "employees": 48,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2023-07-22",
+   "what": "Customer vehicle damaged",
+   "paid": 1000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-23",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  },
+  {
+   "must": "February 15, 2027",
+   "note": "Gives the effective date they want, February 15, 2027, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-28",
+ "broker": "Ruth Lin",
+ "helper": "Priya Cole"
+}

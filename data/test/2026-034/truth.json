@@ -1,0 +1,89 @@
+{
+ "id": "2026-034",
+ "business": "gym",
+ "traps": [
+  "vague",
+  "only_old",
+  "conflict"
+ ],
+ "right": {
+  "legal_name": "Juniper Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": "87-2594931",
+  "founded": 1999,
+  "street": "1689 Mill Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": null,
+  "payroll": null,
+  "employees": 45,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 31500,
+ "application": {
+  "legal_name": "Juniper Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": null,
+  "founded": 1999,
+  "street": "1689 Mill Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": null,
+  "payroll": 1225000,
+  "employees": 45,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-05",
+ "old": {
+  "legal_name": "Juniper Fitness Partners LP",
+  "entity": "Partnership",
+  "fein": "87-2594931",
+  "founded": 1999,
+  "street": "1689 Mill Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 4280000,
+  "payroll": 887000,
+  "employees": 41,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2023-07-02",
+   "what": "Product complaint",
+   "paid": 5500,
+   "status": "Open"
+  },
+  {
+   "date": "2026-03-18",
+   "what": "Tenant fire damage",
+   "paid": 26000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-02",
+ "say": [
+  {
+   "must": "4.5 to 4.7 million",
+   "note": "Says the annual sales is somewhere around 4.5 to 4.7 million, the client still has to confirm the exact number."
+  },
+  {
+   "must": "$1,650,000",
+   "note": "Mentions in passing that the annual payroll is 1,650,000. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-12-07",
+ "broker": "Luis Ortiz",
+ "helper": "Dana Frey"
+}

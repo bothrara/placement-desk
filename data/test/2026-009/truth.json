@@ -1,0 +1,72 @@
+{
+ "id": "2026-009",
+ "business": "landscaping",
+ "traps": [
+  "missing"
+ ],
+ "right": {
+  "legal_name": "Falcon Landscaping Partners LP",
+  "entity": "Partnership",
+  "fein": "34-8527976",
+  "founded": 1976,
+  "street": "4880 Mill Road",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 5620000,
+  "payroll": 1407000,
+  "employees": 56,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": null,
+  "aggregate": 2000000
+ },
+ "claims_count": 1,
+ "claims_paid": 14000,
+ "application": {
+  "legal_name": "Falcon Landscaping Partners LP",
+  "entity": "Partnership",
+  "fein": "34-8527976",
+  "founded": 1976,
+  "street": "4880 Mill Road",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 5620000,
+  "payroll": 1407000,
+  "employees": 56,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": null,
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-06",
+ "old": {
+  "legal_name": "Falcon Landscaping Partners LP",
+  "entity": "Partnership",
+  "fein": "34-8527976",
+  "founded": 1976,
+  "street": "5337 Foundry Lane",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 4470000,
+  "payroll": 1311000,
+  "employees": 52,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2026-01-30",
+   "what": "Water damage to customer property",
+   "paid": 14000,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-12-04",
+ "say": [],
+ "sent": "2026-12-09",
+ "broker": "Ivy Novak",
+ "helper": "Ruth Cole"
+}

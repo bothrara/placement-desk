@@ -1,0 +1,80 @@
+{
+ "id": "2026-037",
+ "business": "commercial bakery",
+ "traps": [
+  "vague",
+  "conflict",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Copper Bakery Partners LP",
+  "entity": "Partnership",
+  "fein": "54-9551427",
+  "founded": 1981,
+  "street": "2766 Depot Street",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": null,
+  "payroll": null,
+  "employees": 35,
+  "effective": "2027-02-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 4000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Copper Bakery Partners LP",
+  "entity": "Partnership",
+  "fein": "54-9551427",
+  "founded": 1981,
+  "street": "2766 Depot Street",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 5760000,
+  "payroll": null,
+  "employees": 35,
+  "effective": "2027-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-25",
+ "old": {
+  "legal_name": "Copper Bakery Partners LP",
+  "entity": "Partnership",
+  "fein": "54-9551427",
+  "founded": 1981,
+  "street": "6984 Mill Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 5330000,
+  "payroll": 810000,
+  "employees": 31,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [],
+ "loss_date": "2026-11-29",
+ "say": [
+  {
+   "must": "1 to 1.2 million",
+   "note": "Says the annual payroll is somewhere around 1 to 1.2 million, the client still has to confirm the exact number."
+  },
+  {
+   "must": "4.9 million",
+   "note": "Mentions in passing that the annual sales is $4.9M. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-04",
+ "broker": "Marcus Lin",
+ "helper": "Luis Ortiz"
+}

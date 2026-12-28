@@ -1,0 +1,71 @@
+{
+ "id": "2026-070",
+ "business": "coffee roaster",
+ "traps": [
+  "conflict",
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "32-5556697",
+  "founded": 1998,
+  "street": null,
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2770000,
+  "payroll": 644000,
+  "employees": 37,
+  "effective": "2027-03-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "32-5556697",
+  "founded": 1998,
+  "street": "9588 Quarry Road",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2770000,
+  "payroll": 644000,
+  "employees": 37,
+  "effective": "2027-03-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-24",
+ "old": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "32-5556697",
+  "founded": 1998,
+  "street": "6375 Market Street",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2560000,
+  "payroll": 473000,
+  "employees": 33,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [],
+ "loss_date": "2026-11-21",
+ "say": [
+  {
+   "must": "9365 Mill Road",
+   "note": "Mentions in passing that the street address of the location is 9365 Mill Road. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-11-26",
+ "broker": "Omar Haddad",
+ "helper": "Tom Ortiz"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "2026-010",
+ "business": "dental laboratory",
+ "traps": [
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Lantern Dental Lab Inc.",
+  "entity": "Corporation",
+  "fein": "32-8584087",
+  "founded": 1990,
+  "street": "847 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3320000,
+  "payroll": 1048000,
+  "employees": 46,
+  "effective": "2027-03-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "claims_count": 2,
+ "claims_paid": 36000,
+ "application": {
+  "legal_name": "Lantern Dental Lab Inc.",
+  "entity": "Corporation",
+  "fein": "32-8584087",
+  "founded": 1990,
+  "street": "847 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 3320000,
+  "payroll": 1048000,
+  "employees": 46,
+  "effective": "2027-03-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-12-02",
+ "old": {
+  "legal_name": "Lantern Dental Lab Inc.",
+  "entity": "Corporation",
+  "fein": "32-8584087",
+  "founded": 1990,
+  "street": "8765 Oak Avenue",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 2630000,
+  "payroll": 820000,
+  "employees": 45,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [
+  {
+   "date": "2026-05-22",
+   "what": "Product complaint",
+   "paid": 19500,
+   "status": "Closed"
+  },
+  {
+   "date": "2024-08-27",
+   "what": "Water damage to customer property",
+   "paid": 16500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-30",
+ "say": [
+  {
+   "must": "32-8854087",
+   "note": "Gives the FEIN as 32-8854087. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-05",
+ "broker": "Ivy Reed",
+ "helper": "Omar Novak"
+}

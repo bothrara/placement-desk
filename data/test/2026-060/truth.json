@@ -1,0 +1,75 @@
+{
+ "id": "2026-060",
+ "business": "cabinet maker",
+ "traps": [
+  "email_only",
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Beacon Cabinetry Inc.",
+  "entity": "Corporation",
+  "fein": "73-4637934",
+  "founded": 1969,
+  "street": "6463 Harbor Street",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2840000,
+  "payroll": 726000,
+  "employees": 19,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Beacon Cabinetry Inc.",
+  "entity": "Corporation",
+  "fein": "73-4637934",
+  "founded": 1969,
+  "street": "9771 Oak Avenue",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2840000,
+  "payroll": 726000,
+  "employees": 19,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-15",
+ "old": {
+  "legal_name": "Beacon Cabinetry Inc.",
+  "entity": "Corporation",
+  "fein": "73-4637934",
+  "founded": 1969,
+  "street": "1987 Market Street",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 2050000,
+  "payroll": 676000,
+  "employees": 18,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [],
+ "loss_date": "2026-11-20",
+ "say": [
+  {
+   "must": "3/1/2027",
+   "note": "Gives the effective date they want, March 1, 2027, because it was left open on the application."
+  },
+  {
+   "must": "6463 Harbor Street",
+   "note": "Says clearly that the street address of the location on the attached application is out of date or wrong, and that the right one is 6463 Harbor Street. (The application says 9771 Oak Avenue.)"
+  }
+ ],
+ "sent": "2026-11-25",
+ "broker": "Ruth Frey",
+ "helper": "Luis Novak"
+}

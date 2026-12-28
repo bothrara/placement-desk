@@ -1,0 +1,96 @@
+{
+ "id": "2026-000",
+ "business": "auto glass repair",
+ "traps": [
+  "only_old",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Prairie Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "42-6278579",
+  "founded": 2020,
+  "street": "8927 Foundry Lane",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 630000,
+  "payroll": 240000,
+  "employees": 6,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 22000,
+ "application": {
+  "legal_name": "Prairie Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "42-6278579",
+  "founded": null,
+  "street": "8927 Foundry Lane",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 630000,
+  "payroll": 240000,
+  "employees": 6,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-02",
+ "old": {
+  "legal_name": "Prairie Auto Glass Partners LP",
+  "entity": "Partnership",
+  "fein": "42-6278579",
+  "founded": 2020,
+  "street": "8633 Quarry Road",
+  "city": "Provo",
+  "zip": "84601",
+  "revenue": 560000,
+  "payroll": 223000,
+  "employees": 4,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2019-10-16",
+   "what": "Customer slipped on wet floor",
+   "paid": 23500,
+   "status": "Closed"
+  },
+  {
+   "date": "2025-07-13",
+   "what": "Customer vehicle damaged",
+   "paid": 16000,
+   "status": "Closed"
+  },
+  {
+   "date": "2023-03-12",
+   "what": "Product complaint",
+   "paid": 6000,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-08-09",
+   "what": "Customer slipped on wet floor",
+   "paid": 8500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-04",
+ "say": [
+  {
+   "must": "January 1, 2027",
+   "note": "Gives the effective date they want, January 1, 2027, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-12-09",
+ "broker": "Ruth Novak",
+ "helper": "Tom Haddad"
+}

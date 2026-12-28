@@ -1,0 +1,70 @@
+{
+ "id": "2026-075",
+ "business": "coffee roaster",
+ "traps": [
+  "corrected"
+ ],
+ "right": {
+  "legal_name": "Prairie Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "26-3004562",
+  "founded": 1982,
+  "street": "9462 Mill Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 2470000,
+  "payroll": 675000,
+  "employees": 31,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Prairie Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "26-3004562",
+  "founded": 1982,
+  "street": "6498 Foundry Lane",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 2470000,
+  "payroll": 675000,
+  "employees": 31,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Northfield Mutual",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-22",
+ "old": {
+  "legal_name": "Prairie Coffee Roasters Partners LP",
+  "entity": "Partnership",
+  "fein": "26-3004562",
+  "founded": 1982,
+  "street": "5581 Quarry Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 2170000,
+  "payroll": 561000,
+  "employees": 29,
+  "effective": "2026-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-02-20",
+ "claims": [],
+ "loss_date": "2026-11-22",
+ "say": [
+  {
+   "must": "9462 Mill Road",
+   "note": "Says clearly that the street address of the location on the attached application is out of date or wrong, and that the right one is 9462 Mill Road. (The application says 6498 Foundry Lane.)"
+  }
+ ],
+ "sent": "2026-11-27",
+ "broker": "Grace Cole",
+ "helper": "Grace Haddad"
+}

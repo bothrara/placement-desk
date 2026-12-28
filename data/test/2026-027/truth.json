@@ -1,0 +1,94 @@
+{
+ "id": "2026-027",
+ "business": "dental laboratory",
+ "traps": [
+  "vague",
+  "other_client"
+ ],
+ "right": {
+  "legal_name": "Falcon Dental Lab Partners LP",
+  "entity": "Partnership",
+  "fein": "25-8939750",
+  "founded": 1992,
+  "street": "5754 Harbor Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 5440000,
+  "payroll": null,
+  "employees": 68,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 37500,
+ "application": {
+  "legal_name": "Falcon Dental Lab Partners LP",
+  "entity": "Partnership",
+  "fein": "25-8939750",
+  "founded": 1992,
+  "street": "5754 Harbor Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 5440000,
+  "payroll": null,
+  "employees": 68,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-10",
+ "old": {
+  "legal_name": "Falcon Dental Lab Partners LP",
+  "entity": "Partnership",
+  "fein": "25-8939750",
+  "founded": 1992,
+  "street": "5754 Harbor Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 5160000,
+  "payroll": 622000,
+  "employees": 66,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [
+  {
+   "date": "2025-03-10",
+   "what": "Water damage to customer property",
+   "paid": 22000,
+   "status": "Open"
+  },
+  {
+   "date": "2021-12-13",
+   "what": "Water damage to customer property",
+   "paid": 500,
+   "status": "Closed"
+  },
+  {
+   "date": "2023-07-21",
+   "what": "Product complaint",
+   "paid": 15500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-15",
+ "say": [
+  {
+   "must": "800-900k",
+   "note": "Says the annual payroll is somewhere around 800-900k, the client still has to confirm the exact number."
+  },
+  {
+   "must": "$6,020,000",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Birch Flooring LLC, whose annual sales are $6,020,000 and whose policy renews on March 15, 2027."
+  }
+ ],
+ "sent": "2026-11-20",
+ "broker": "Luis Cole",
+ "helper": "Marcus Lin"
+}

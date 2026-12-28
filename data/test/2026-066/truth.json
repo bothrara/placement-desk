@@ -1,0 +1,72 @@
+{
+ "id": "2026-066",
+ "business": "metal machine shop",
+ "traps": [
+  "other_client",
+  "only_old",
+  "missing"
+ ],
+ "right": {
+  "legal_name": "Juniper Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "28-8412019",
+  "founded": 1966,
+  "street": "141 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2580000,
+  "payroll": 389000,
+  "employees": null,
+  "effective": "2027-02-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 3000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Juniper Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "28-8412019",
+  "founded": null,
+  "street": "141 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 2580000,
+  "payroll": 389000,
+  "employees": null,
+  "effective": "2027-02-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-12-01",
+ "old": {
+  "legal_name": "Juniper Machine Works Inc.",
+  "entity": "Corporation",
+  "fein": "28-8412019",
+  "founded": 1966,
+  "street": "141 Quarry Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1810000,
+  "payroll": 337000,
+  "employees": 22,
+  "effective": "2026-02-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-23",
+ "claims": [],
+ "loss_date": "2026-11-29",
+ "say": [
+  {
+   "must": "1,680,000",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Pioneer Pet Supply LLC, whose annual sales are 1,680,000 and whose policy renews on March 15, 2027."
+  }
+ ],
+ "sent": "2026-12-04",
+ "broker": "Omar Haddad",
+ "helper": "Marcus Novak"
+}

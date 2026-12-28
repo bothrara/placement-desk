@@ -1,0 +1,71 @@
+{
+ "id": "2026-008",
+ "business": "catering",
+ "traps": [
+  "missing",
+  "conflict"
+ ],
+ "right": {
+  "legal_name": "Willow Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "71-1804695",
+  "founded": 1966,
+  "street": "9864 Mill Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": null,
+  "payroll": 320000,
+  "employees": 12,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Willow Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "71-1804695",
+  "founded": null,
+  "street": "9864 Mill Road",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1660000,
+  "payroll": 320000,
+  "employees": 12,
+  "effective": "2027-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-18",
+ "old": {
+  "legal_name": "Willow Catering Partners LP",
+  "entity": "Partnership",
+  "fein": "71-1804695",
+  "founded": 1966,
+  "street": "2501 Market Street",
+  "city": "Tulsa",
+  "zip": "74103",
+  "revenue": 1510000,
+  "payroll": 248000,
+  "employees": 11,
+  "effective": "2026-04-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-02-20",
+ "claims": [],
+ "loss_date": "2026-11-18",
+ "say": [
+  {
+   "must": "$1.41M",
+   "note": "Mentions in passing that the annual sales is 1.41 million. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  }
+ ],
+ "sent": "2026-11-23",
+ "broker": "Luis Reed",
+ "helper": "Dana Reed"
+}

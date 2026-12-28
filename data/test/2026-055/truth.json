@@ -1,0 +1,71 @@
+{
+ "id": "2026-055",
+ "business": "dental laboratory",
+ "traps": [
+  "only_old",
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Orchard Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "33-6487986",
+  "founded": 2007,
+  "street": "7509 Mill Road",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": null,
+  "payroll": 2627000,
+  "employees": null,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Orchard Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "33-6487986",
+  "founded": 2007,
+  "street": "7509 Mill Road",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": null,
+  "payroll": 2627000,
+  "employees": null,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-21",
+ "old": {
+  "legal_name": "Orchard Dental Lab LLC",
+  "entity": "LLC",
+  "fein": "33-6487986",
+  "founded": 2007,
+  "street": "8790 Market Street",
+  "city": "Salem",
+  "zip": "97301",
+  "revenue": 5880000,
+  "payroll": 2384000,
+  "employees": 98,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [],
+ "loss_date": "2026-11-21",
+ "say": [
+  {
+   "must": "7.8 to 8 million",
+   "note": "Says the annual sales is somewhere around 7.8 to 8 million, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-11-26",
+ "broker": "Luis Frey",
+ "helper": "Dana Ortiz"
+}

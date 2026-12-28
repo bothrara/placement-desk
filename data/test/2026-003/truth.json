@@ -1,0 +1,88 @@
+{
+ "id": "2026-003",
+ "business": "cabinet maker",
+ "traps": [
+  "corrected",
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Beacon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "36-1784073",
+  "founded": 1972,
+  "street": "4732 Quarry Road",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 5850000,
+  "payroll": null,
+  "employees": 89,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "claims_count": 2,
+ "claims_paid": 6000,
+ "application": {
+  "legal_name": "Beacon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "36-1784073",
+  "founded": 1972,
+  "street": "9802 Oak Avenue",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 5850000,
+  "payroll": null,
+  "employees": 89,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-25",
+ "old": {
+  "legal_name": "Beacon Cabinetry LLC",
+  "entity": "LLC",
+  "fein": "36-1784073",
+  "founded": 1972,
+  "street": "1700 Foundry Lane",
+  "city": "Macon",
+  "zip": "31201",
+  "revenue": 5030000,
+  "payroll": 1425000,
+  "employees": 88,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2022-12-20",
+   "what": "Customer slipped on wet floor",
+   "paid": 1000,
+   "status": "Closed"
+  },
+  {
+   "date": "2025-02-22",
+   "what": "Customer slipped on wet floor",
+   "paid": 5000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-22",
+ "say": [
+  {
+   "must": "4732 Quarry Road",
+   "note": "Says clearly that the street address of the location on the attached application is out of date or wrong, and that the right one is 4732 Quarry Road. (The application says 9802 Oak Avenue.)"
+  },
+  {
+   "must": "1.8 to 2 million",
+   "note": "Says the annual payroll is somewhere around 1.8 to 2 million, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-11-27",
+ "broker": "Helen Lin",
+ "helper": "Ivy Lin"
+}

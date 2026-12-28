@@ -1,0 +1,87 @@
+{
+ "id": "2026-041",
+ "business": "landscaping",
+ "traps": [
+  "vague",
+  "conflict",
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Pioneer Landscaping LLC",
+  "entity": "LLC",
+  "fein": "41-7824005",
+  "founded": 1973,
+  "street": null,
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": null,
+  "payroll": 1704000,
+  "employees": 71,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 4000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Pioneer Landscaping LLC",
+  "entity": "LLC",
+  "fein": "41-7824005",
+  "founded": 1973,
+  "street": "3486 Mill Road",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": null,
+  "payroll": 1704000,
+  "employees": 71,
+  "effective": "2027-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Bluestem Insurance Company",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-15",
+ "old": {
+  "legal_name": "Pioneer Landscaping LLC",
+  "entity": "LLC",
+  "fein": "41-7824005",
+  "founded": 1973,
+  "street": "6606 Commerce Drive",
+  "city": "Boise",
+  "zip": "83702",
+  "revenue": 5330000,
+  "payroll": 1205000,
+  "employees": 70,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2020-01-13",
+   "what": "Water damage to customer property",
+   "paid": 10500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-21",
+ "say": [
+  {
+   "must": "5.7 to 5.9 million",
+   "note": "Says the annual sales is somewhere around 5.7 to 5.9 million, the client still has to confirm the exact number."
+  },
+  {
+   "must": "192 Commerce Drive",
+   "note": "Mentions in passing that the street address of the location is 192 Commerce Drive. The writer does not notice that the application says something else, so do not mention the application or any difference or change."
+  },
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-11-26",
+ "broker": "Luis Baker",
+ "helper": "Marcus Lin"
+}

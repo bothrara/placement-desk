@@ -1,0 +1,89 @@
+{
+ "id": "2026-047",
+ "business": "coffee roaster",
+ "traps": [
+  "fein_typo",
+  "corrected",
+  "vague"
+ ],
+ "right": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "26-8831801",
+  "founded": 1990,
+  "street": "3377 Oak Avenue",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 1160000,
+  "payroll": null,
+  "employees": 15,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "claims_count": 2,
+ "claims_paid": 33000,
+ "application": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "26-8831801",
+  "founded": 1990,
+  "street": "2437 Mill Road",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 1160000,
+  "payroll": null,
+  "employees": 15,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Harborline Insurance",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-23",
+ "old": {
+  "legal_name": "Juniper Coffee Roasters Inc.",
+  "entity": "Corporation",
+  "fein": "26-8831801",
+  "founded": 1990,
+  "street": "8188 Mill Road",
+  "city": "Edmond",
+  "zip": "73034",
+  "revenue": 1080000,
+  "payroll": 208000,
+  "employees": 11,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2023-04-17",
+   "what": "Tenant fire damage",
+   "paid": 24000,
+   "status": "Closed"
+  },
+  {
+   "date": "2024-02-08",
+   "what": "Customer slipped on wet floor",
+   "paid": 9000,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-11-20",
+ "say": [
+  {
+   "must": "3377 Oak Avenue",
+   "note": "Says clearly that the street address of the location on the attached application is out of date or wrong, and that the right one is 3377 Oak Avenue. (The application says 2437 Mill Road.)"
+  },
+  {
+   "must": "200-300k",
+   "note": "Says the annual payroll is somewhere around 200-300k, the client still has to confirm the exact number."
+  }
+ ],
+ "sent": "2026-11-25",
+ "broker": "Dana Ortiz",
+ "helper": "Helen Haddad"
+}

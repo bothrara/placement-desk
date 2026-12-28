@@ -1,0 +1,83 @@
+{
+ "id": "2026-001",
+ "business": "auto glass repair",
+ "traps": [
+  "limits_up",
+  "missing",
+  "email_only"
+ ],
+ "right": {
+  "legal_name": "Pioneer Auto Glass LLC",
+  "entity": "LLC",
+  "fein": "63-7807791",
+  "founded": 1991,
+  "street": "480 Quarry Road",
+  "city": "Madison",
+  "zip": null,
+  "revenue": 2960000,
+  "payroll": 962000,
+  "employees": 35,
+  "effective": "2027-03-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 4000000
+ },
+ "claims_count": 1,
+ "claims_paid": 1500,
+ "application": {
+  "legal_name": "Pioneer Auto Glass LLC",
+  "entity": "LLC",
+  "fein": "63-7807791",
+  "founded": 1991,
+  "street": "480 Quarry Road",
+  "city": "Madison",
+  "zip": null,
+  "revenue": null,
+  "payroll": 962000,
+  "employees": 35,
+  "effective": "2027-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-20",
+ "old": {
+  "legal_name": "Pioneer Auto Glass LLC",
+  "entity": "LLC",
+  "fein": "63-7807791",
+  "founded": 1991,
+  "street": "1432 Commerce Drive",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 2450000,
+  "payroll": 755000,
+  "employees": 34,
+  "effective": "2026-03-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Great Plains Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-20",
+ "claims": [
+  {
+   "date": "2022-09-04",
+   "what": "Customer slipped on wet floor",
+   "paid": 1500,
+   "status": "Open"
+  }
+ ],
+ "loss_date": "2026-11-21",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  },
+  {
+   "must": "2.96 million",
+   "note": "Gives the annual sales, 2.96 million, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-26",
+ "broker": "Ivy Frey",
+ "helper": "Ruth Novak"
+}

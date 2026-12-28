@@ -1,0 +1,89 @@
+{
+ "id": "2026-059",
+ "business": "craft brewery",
+ "traps": [
+  "limits_up"
+ ],
+ "right": {
+  "legal_name": "Copper Brewing Inc.",
+  "entity": "Corporation",
+  "fein": "81-8258751",
+  "founded": 2013,
+  "street": "2761 Market Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 4150000,
+  "payroll": 1416000,
+  "employees": 43,
+  "effective": "2027-01-15",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 4000000
+ },
+ "claims_count": 2,
+ "claims_paid": 33500,
+ "application": {
+  "legal_name": "Copper Brewing Inc.",
+  "entity": "Corporation",
+  "fein": "81-8258751",
+  "founded": 2013,
+  "street": "2761 Market Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 4150000,
+  "payroll": 1416000,
+  "employees": 43,
+  "effective": "2027-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-12-01",
+ "old": {
+  "legal_name": "Copper Brewing Inc.",
+  "entity": "Corporation",
+  "fein": "81-8258751",
+  "founded": 2013,
+  "street": "2761 Market Street",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 3360000,
+  "payroll": 1190000,
+  "employees": 39,
+  "effective": "2026-01-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-12-06",
+ "claims": [
+  {
+   "date": "2024-02-17",
+   "what": "Customer vehicle damaged",
+   "paid": 28500,
+   "status": "Open"
+  },
+  {
+   "date": "2026-07-23",
+   "what": "Customer slipped on wet floor",
+   "paid": 5000,
+   "status": "Closed"
+  },
+  {
+   "date": "2020-09-02",
+   "what": "Tenant fire damage",
+   "paid": 16500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-02",
+ "say": [
+  {
+   "must": "4",
+   "note": "Says their landlord or a big customer now wants higher limits, so please quote 2 million per occurrence and 4 million aggregate instead of what the application says."
+  }
+ ],
+ "sent": "2026-12-07",
+ "broker": "Tom Baker",
+ "helper": "Ivy Lin"
+}

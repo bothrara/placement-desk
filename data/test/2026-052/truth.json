@@ -1,0 +1,71 @@
+{
+ "id": "2026-052",
+ "business": "metal machine shop",
+ "traps": [
+  "email_only",
+  "only_old"
+ ],
+ "right": {
+  "legal_name": "Cedar Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "31-6622581",
+  "founded": 2004,
+  "street": "5161 Quarry Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 800000,
+  "payroll": 217000,
+  "employees": 9,
+  "effective": "2027-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "claims_count": 0,
+ "claims_paid": 0,
+ "application": {
+  "legal_name": "Cedar Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "31-6622581",
+  "founded": null,
+  "street": "5161 Quarry Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 800000,
+  "payroll": 217000,
+  "employees": 9,
+  "effective": null,
+  "each_occurrence": 1000000,
+  "prior_carrier": "Sentry Oak",
+  "aggregate": 2000000
+ },
+ "application_date": "2026-11-16",
+ "old": {
+  "legal_name": "Cedar Machine Works Partners LP",
+  "entity": "Partnership",
+  "fein": "31-6622581",
+  "founded": 2004,
+  "street": "5161 Quarry Road",
+  "city": "Madison",
+  "zip": "53703",
+  "revenue": 720000,
+  "payroll": 193000,
+  "employees": 7,
+  "effective": "2026-02-15",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2026-01-06",
+ "claims": [],
+ "loss_date": "2026-11-15",
+ "say": [
+  {
+   "must": "February 15, 2027",
+   "note": "Gives the effective date they want, February 15, 2027, because it was left open on the application."
+  }
+ ],
+ "sent": "2026-11-20",
+ "broker": "Ruth Frey",
+ "helper": "Ruth Baker"
+}

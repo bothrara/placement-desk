@@ -1,0 +1,101 @@
+{
+ "id": "2026-065",
+ "business": "commercial bakery",
+ "traps": [
+  "other_client",
+  "missing",
+  "fein_typo"
+ ],
+ "right": {
+  "legal_name": "Birch Bakery LLC",
+  "entity": "LLC",
+  "fein": "33-3973796",
+  "founded": 2009,
+  "street": "4368 Foundry Lane",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 7900000,
+  "payroll": 1436000,
+  "employees": 57,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 3000000
+ },
+ "claims_count": 2,
+ "claims_paid": 23000,
+ "application": {
+  "legal_name": "Birch Bakery LLC",
+  "entity": "LLC",
+  "fein": "33-3973796",
+  "founded": null,
+  "street": "4368 Foundry Lane",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 7900000,
+  "payroll": 1436000,
+  "employees": 57,
+  "effective": "2027-01-01",
+  "each_occurrence": 2000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 3000000
+ },
+ "application_date": "2026-11-28",
+ "old": {
+  "legal_name": "Birch Bakery LLC",
+  "entity": "LLC",
+  "fein": "33-3973796",
+  "founded": 2009,
+  "street": "4368 Foundry Lane",
+  "city": "Peoria",
+  "zip": "61602",
+  "revenue": 6460000,
+  "payroll": 1039000,
+  "employees": 55,
+  "effective": "2026-01-01",
+  "each_occurrence": 1000000,
+  "prior_carrier": "Keystone Casualty",
+  "aggregate": 2000000
+ },
+ "old_date": "2025-11-22",
+ "claims": [
+  {
+   "date": "2023-03-21",
+   "what": "Water damage to customer property",
+   "paid": 10500,
+   "status": "Closed"
+  },
+  {
+   "date": "2021-01-13",
+   "what": "Product complaint",
+   "paid": 1500,
+   "status": "Open"
+  },
+  {
+   "date": "2024-04-22",
+   "what": "Customer slipped on wet floor",
+   "paid": 12500,
+   "status": "Open"
+  },
+  {
+   "date": "2021-07-02",
+   "what": "Customer slipped on wet floor",
+   "paid": 1500,
+   "status": "Closed"
+  }
+ ],
+ "loss_date": "2026-12-01",
+ "say": [
+  {
+   "must": "1.82 million",
+   "note": "Also asks, in one or two sentences, for the status of a different client, Orchard Bakery LLC, whose annual sales are 1.82 million and whose policy renews on March 15, 2027."
+  },
+  {
+   "must": "33-3937796",
+   "note": "Gives the FEIN as 33-3937796. Do not mention any doubt."
+  }
+ ],
+ "sent": "2026-12-06",
+ "broker": "Grace Cole",
+ "helper": "Grace Reed"
+}
